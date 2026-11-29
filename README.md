@@ -1,9 +1,9 @@
 # 0FUMO — Smoking cessation support
 
+**Project type:** Academic project · Software Engineering I
+
 A web application for recording cravings, tracking daily progress and finding
 relaxation resources while working toward quitting smoking.
-
-**Status:** Academic project · Programming Language 1, IFSP.
 
 [![CI](https://github.com/ErickHTF/0FUMO/actions/workflows/ci.yml/badge.svg)](https://github.com/ErickHTF/0FUMO/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
@@ -97,7 +97,7 @@ See the [architecture guide](docs/architecture.md) for the source layout and
 
 ## Project context
 
-Developed for the Programming Language 1 course at IFSP. Course documents and
+Developed for the Software Engineering I course at IFSP. Course documents and
 the interface are in Portuguese; this README provides an English project overview.
 
 No license is currently included in this repository.
